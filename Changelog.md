@@ -4,6 +4,37 @@ Versionshistorie und Update-Informationen.
 
 ---
 
+## 📌 Version 1.4 (Release) – 2026-06-29
+
+**🔧 IIS AppPool XML-Parsing Fixes, HealthChecker Integration & PDF-Optimierung**
+
+### ✨ Änderungen
+- **Integriert:** 17 HealthChecker-Diagnose-Checks für detaillierte Exchange-Umgebung-Analyse
+  - Server-Überblick, Speichernutzung, CPU-Auslastung
+  - DAG-Status und Datenbank-Copies
+  - Transporteinstellungen und Rollen
+  - Zertifikate und Ablauf-Benachrichtigungen
+- **IIS AppPool Recycling:** XML-Struktur korrigiert (ApplicationHost.config Parsing)
+  - Korrekte Element-Pfade für Recycling-Konfiguration
+  - Detaillierte Recycling-Zeit Erfassung (4h, 14h, Event-basiert)
+  - Verbesserte Assessment-Logik für Exchange vs. Non-Exchange Pools
+- **PDF-Export optimiert:** Page-Break-Handling für besseres Drucklayout
+  - Entfernte aggressive "page-break-before: always" auf Server-Header
+  - Verbesserte Tabellenumbruch-Handhabung
+  - Orphans/Widows-Control für bessere Textumbrüche
+
+### 📚 Technisch
+- Raffinierte XML-Namespace-Behandlung für ApplicationHost.config
+- Erweiterte CSS @media print Regeln
+- Robustere CIM Session-Fehlerbehandlung
+
+### 🔄 Kompatibilität
+- ✅ Exchange 2019, Exchange Server Subscription Edition (SE)
+- ✅ PowerShell 5.0+
+- ✅ Remote & Local Execution
+
+---
+
 ## 📌 Version 1.3 (Release) – 2026-06-10
 
 **🐛 Verbesserte Exchange-Edition-Erkennung**
@@ -84,7 +115,8 @@ Das Projekt folgt **Semantic Versioning** (`v[MAJOR].[MINOR].[PATCH]`).
 
 | Version | Release | Support bis | Status |
 | :--- | :--- | :--- | :--- |
-| v1.3 | 2026-06-10 | 2027-06-10 | 🟢 Active |
-| v1.1 | 2026-06-04 | 2027-06-04 | 🟢 Active |
+| v1.4 | 2026-06-29 | 2027-06-29 | 🟢 Active |
+| v1.3 | 2026-06-10 | 2027-06-10 | 🟡 Legacy |
+| v1.1 | 2026-06-04 | 2027-06-04 | 🟡 Legacy |
 | v1.0 | 2026-06-03 | 2027-06-03 | 🟡 Legacy |
 | v2.0 | 2027 | TBD | 🔵 Future |

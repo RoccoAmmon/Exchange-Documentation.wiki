@@ -88,4 +88,4 @@ Das **Exchange Dokumentations-Tool** erstellt automatisch eine umfassende **HTML
 
 ---
 
-**Version:** 1.0 | **Letztes Update:** 2026-06-04 | **Autor:** Rocco Ammon
+**Version:** 1.4 | **Letztes Update:** 2026-06-29 | **Autor:** Rocco Ammon
