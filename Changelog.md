@@ -23,10 +23,11 @@ Versionshistorie und Update-Informationen.
 - **Security CVE Prüfung** – CVE-2021-34470, CVE-2022-21978
 - **HTTP Proxy Konfiguration** – WinHTTP, Registry, netsh
   - **Installierte Antivirenlösung** – SecurityCenter WMI, Registry, Microsoft Defender Status
+  - **NIC Receive Buffer Analyse** – 10/25/40 Gbit/s Check, Intel/Microsoft-Empfehlung
 
 ### 📚 Technisch
 - Version auf 1.7 aktualisiert (Synopsis, GUI, Konsole)
-- 14 neue Funktionen implementiert (Nr. 43–56)
+- 15 neue Funktionen implementiert (Nr. 43–57)
 - CHANGELOG.md, Readme.md und Wiki aktualisiert
 
 ---
