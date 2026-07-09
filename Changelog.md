@@ -4,6 +4,50 @@ Versionshistorie und Update-Informationen.
 
 ---
 
+## 📌 Version 1.6 (Release) – 2026-07-10
+
+**✨ 7 neue Dokumentationsbereiche**
+
+### ✨ Änderungen
+- **Message Queue Analyse** – Warteschlangen, Status, Nachrichtenanzahl pro Server
+- **Calendar & Resource Mailbox** – Raum-/Ressourcenpostfächer, AutomateProcessing, BookingWindow, AllowConflicts
+- **Exchange Archive** – Archivpostfächer, ArchiveQuota, ArchiveWarningQuota, Auto-Expanding Archive
+- **Exchange Message Size Limits** – Limits auf Org-, Connector-, Remote-Domain- und Benutzer-Ebene
+- **Partner Applications** – OAuth-App-Registrierungen (SharePoint, Skype, CRM)
+- **Federated Sharing** – Federation Trust, Organization Relationships, Federated Domains
+- **OAuth / Certificate Based Auth** – Auth Server, Auth Config, OAuth-Zertifikate, CBA
+
+### 📚 Technisch
+- Version auf 1.6 aktualisiert (Synopsis, GUI, Konsole)
+- CHANGELOG.md und Readme.md aktualisiert
+- GUI Version-Badge auf schwarze Schrift umgestellt
+
+---
+
+## 📌 Version 1.5 (Release) – 2026-06-30
+
+**🎨 Modernes GUI-Redesign & Bugfixes**
+
+### ✨ Änderungen
+- **Komplett überarbeitete WPF-Oberfläche** mit modernem Design
+- **Farbverlauf-Header** mit Version-Badge
+- **Moderne Karten (Cards)** mit Schatteneffekten für alle Bereiche
+- **Kategorisierte Server-Auswahl** mit Icons und Farbcodierung
+- **Neue Status-Anzeige** mit farbigen Hinweisen (Error/Success/Info)
+- **Elegante Toggle-Buttons** für Ausgabeformat-Auswahl
+- **Custom ScrollViewer, CheckBox, TextBox und Button-Styles**
+
+### 🐛 Bugfixes
+- `[System.Windows.GridLength]::Star` → korrekte `::new(1, Star)` Syntax
+- `[System.Windows.Media.Brushes]::FromArgb` → `SolidColorBrush::new(Color::FromArgb)` (8 Stellen)
+- Doppelte `Thumb`-Zuweisung im ScrollBar-Template entfernt
+- `LetterSpacing` aus XAML entfernt (nicht in WPF unterstützt)
+- **Verbesserte Fehlerbehandlung** und Logging-Mechanismen
+- **Automatische Erstellung** des Ausgabeverzeichnisses
+- Fallback-Verzeichniserstellung in `Write-Log` Funktion
+
+---
+
 ## 📌 Version 1.4 (Release) – 2026-06-29
 
 **🔧 IIS AppPool XML-Parsing Fixes, HealthChecker Integration & PDF-Optimierung**

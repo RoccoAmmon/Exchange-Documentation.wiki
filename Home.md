@@ -45,6 +45,13 @@ Das **Exchange Dokumentations-Tool** erstellt automatisch eine umfassende **HTML
 ✅ **Compliance & DLP**  
 ✅ **Active Directory Integration**  
 ✅ **Event Logs & Status**  
+✅ **Message Queue Analyse** (v1.6)  
+✅ **Calendar & Resource Mailboxen** (v1.6)  
+✅ **Exchange Archive** (v1.6)  
+✅ **Message Size Limits** (v1.6)  
+✅ **Partner Applications** (v1.6)  
+✅ **Federated Sharing** (v1.6)  
+✅ **OAuth / Certificate Based Auth** (v1.6)  
 
 ---
 

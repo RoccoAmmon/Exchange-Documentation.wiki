@@ -109,7 +109,15 @@ $availableSections = @(
     'AntiSpamAntiMalware',        # Anti-Spam/Anti-Malware
     'Compliance',                  # DLP, Litigation Hold, etc.
     'SMTPRelay',                   # SMTP-Relay-Konfiguration
-    'EventLogs'                    # Event Logs (letzte 7 Tage)
+    'EventLogs',                   # Event Logs (letzte 7 Tage)
+    # Ab v1.6
+    'MessageQueue',                # Message Queue Analyse
+    'MessageSizeLimits',           # Message Size Limits
+    'PartnerApps',                 # Partner Applications
+    'FederatedSharing',            # Federated Sharing
+    'OAuthCBA',                    # OAuth / Certificate Based Auth
+    'ArchiveConfig',               # Exchange Archive Konfiguration
+    'CalendarResource'             # Calendar & Resource Mailbox
 )
 ```
 

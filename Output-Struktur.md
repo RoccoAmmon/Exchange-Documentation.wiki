@@ -278,6 +278,65 @@ Pro Zertifikat:
 - RBAC-Rollen & Mitglieder
 ```
 
+### 13. Message Queue Analyse (v1.6)
+```
+Pro Server:
+- Transport-Warteschlangen
+- Status, Nachrichtenanzahl, Delivery Type
+- Retry- und Suspended-Queues
+```
+
+### 14. Calendar & Resource Mailbox (v1.6)
+```
+- Raumpostfächer (Room Mailboxes)
+  - AutomateProcessing, BookingWindow, AllowConflicts
+  - Raumkapazität, Max. Dauer
+- Ressourcenpostfächer (Equipment Mailboxes)
+- Calendar Processing Defaults
+```
+
+### 15. Exchange Archive (v1.6)
+```
+- Postfächer mit aktiviertem Archiv
+  - Archiv-Datenbank, Status, Quota, WarningQuota
+  - Auto-Expanding Archive
+- Archiv-Datenbanken
+```
+
+### 16. Message Size Limits (v1.6)
+```
+- Organisations-Level (TransportConfig)
+- Send Connector Limits
+- Receive Connector Limits
+- Remote Domain Limits
+- Postfach-Individuelle Limits
+- Best Practice Empfehlungen
+```
+
+### 17. Partner Applications (v1.6)
+```
+- Name, Application ID, Aktiviert
+- Realm, Auth Metadata URL
+- Linked Account
+```
+
+### 18. Federated Sharing (v1.6)
+```
+- Federation Trust (Namespace, TokenIssuer, Status)
+- Organization Relationships (FreeBusy, MailTips)
+- Federated Organization Identifier
+```
+
+### 19. OAuth / Certificate Based Auth (v1.6)
+```
+- Auth Server (Typ, Metadata URL, Realm)
+- Auth Config (OAuth-Zertifikate, Rollover)
+- Intra-Organization Connectors
+- OAuth 2.0 Client Profile
+- Certificate Based Authentication (CBA)
+- Best Practices
+```
+
 ### 13. E-Mail-Policies
 ```
 - E-Mail-Adressrichtlinien
