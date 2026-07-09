@@ -117,7 +117,22 @@ $availableSections = @(
     'FederatedSharing',            # Federated Sharing
     'OAuthCBA',                    # OAuth / Certificate Based Auth
     'ArchiveConfig',               # Exchange Archive Konfiguration
-    'CalendarResource'             # Calendar & Resource Mailbox
+    'CalendarResource',             # Calendar & Resource Mailbox
+    # Ab v1.7
+    'WindowsFeatures',             # Windows Features & Rollen
+    'DotNetFramework',             # .NET Framework Version & DLLs
+    'PendingReboot',               # Ausstehende Neustarts
+    'CpuThrottling',               # CPU Throttling Analyse
+    'VCRedist',                    # Visual C++ Redistributable
+    'CredentialGuard',             # Credential Guard Status
+    'LocalAdmin',                  # Lokale Administratoren
+    'DomainTrust',                 # Domain Trusts & Verschlüsselung
+    'FIPFS',                       # FIP-FS Scan Engine Version
+    'SettingOverride',             # Exchange Setting Overrides
+    'ServerComponent',             # Server Component State
+    'SecurityCVE',                 # Security CVE Prüfung
+    'HttpProxy',                   # HTTP Proxy Konfiguration
+    'AntivirusProduct'             # Installierte Antivirenlösung
 )
 ```
 

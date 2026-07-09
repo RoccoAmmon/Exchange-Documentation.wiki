@@ -4,6 +4,33 @@ Versionshistorie und Update-Informationen.
 
 ---
 
+## 📌 Version 1.7 (Release) – 2026-07-10
+
+**✨ 13 neue System- & Sicherheitschecks**
+
+### ✨ Änderungen
+- **Windows Features & Rollen** – Installierte Server Rollen per CIM/DISM
+- **.NET Framework Version & DLLs** – Release-Key, Assembly-Versionen
+- **Ausstehende Neustarts** – 6 Prüfmethoden (PendingFileRename, WU, CBS, ServerMgr, CIM, SCCM)
+- **CPU Throttling Analyse** – CurrentClockSpeed vs MaxClockSpeed
+- **Visual C++ Redistributable** – 32/64-Bit Versionen via Registry
+- **Credential Guard Status** – LsaCfgFlags, Virtualization Based Security
+- **Lokale Administratoren** – Mitglieder via CIM/ADSI
+- **Domain Trusts & Verschlüsselung** – Trust-Typen, SupportedEncryptionTypes
+- **FIP-FS Scan Engine Version** – Anti-Malware Engine, Pattern-Update
+- **Exchange Setting Overrides** – Alle aktiven Overrides dokumentieren
+- **Exchange Server Component State** – Maintenance Mode Erkennung
+- **Security CVE Prüfung** – CVE-2021-34470, CVE-2022-21978
+- **HTTP Proxy Konfiguration** – WinHTTP, Registry, netsh
+  - **Installierte Antivirenlösung** – SecurityCenter WMI, Registry, Microsoft Defender Status
+
+### 📚 Technisch
+- Version auf 1.7 aktualisiert (Synopsis, GUI, Konsole)
+- 14 neue Funktionen implementiert (Nr. 43–56)
+- CHANGELOG.md, Readme.md und Wiki aktualisiert
+
+---
+
 ## 📌 Version 1.6 (Release) – 2026-07-10
 
 **✨ 7 neue Dokumentationsbereiche**

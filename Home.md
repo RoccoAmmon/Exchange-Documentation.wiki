@@ -52,6 +52,20 @@ Das **Exchange Dokumentations-Tool** erstellt automatisch eine umfassende **HTML
 ✅ **Partner Applications** (v1.6)  
 ✅ **Federated Sharing** (v1.6)  
 ✅ **OAuth / Certificate Based Auth** (v1.6)  
+✅ **Windows Features & Rollen** (v1.7)  
+✅ **.NET Framework Version & DLLs** (v1.7)  
+✅ **Ausstehende Neustarts** (v1.7)  
+✅ **CPU Throttling Analyse** (v1.7)  
+✅ **Visual C++ Redistributable** (v1.7)  
+✅ **Credential Guard Status** (v1.7)  
+✅ **Lokale Administratoren** (v1.7)  
+✅ **Domain Trusts & Verschlüsselung** (v1.7)  
+✅ **FIP-FS Scan Engine Version** (v1.7)  
+✅ **Exchange Setting Overrides** (v1.7)  
+✅ **Server Component State** (v1.7)  
+✅ **Security CVE Prüfung** (v1.7)  
+✅ **HTTP Proxy Konfiguration** (v1.7)  
+✅ **Installierte Antivirenlösung** (v1.7)  
 
 ---
 
@@ -95,4 +109,4 @@ Das **Exchange Dokumentations-Tool** erstellt automatisch eine umfassende **HTML
 
 ---
 
-**Version:** 1.4 | **Letztes Update:** 2026-06-29 | **Autor:** Rocco Ammon
+**Version:** 1.7 | **Letztes Update:** 2026-07-10 | **Autor:** Rocco Ammon
