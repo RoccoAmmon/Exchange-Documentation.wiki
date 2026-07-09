@@ -6,7 +6,7 @@ Versionshistorie und Update-Informationen.
 
 ## 📌 Version 1.7 (Release) – 2026-07-10
 
-**✨ 13 neue System- & Sicherheitschecks**
+**✨ 15 neue System- & Sicherheitschecks**
 
 ### ✨ Änderungen
 - **Windows Features & Rollen** – Installierte Server Rollen per CIM/DISM
@@ -22,11 +22,12 @@ Versionshistorie und Update-Informationen.
 - **Exchange Server Component State** – Maintenance Mode Erkennung
 - **Security CVE Prüfung** – CVE-2021-34470, CVE-2022-21978
 - **HTTP Proxy Konfiguration** – WinHTTP, Registry, netsh
-  - **Installierte Antivirenlösung** – SecurityCenter WMI, Registry, Microsoft Defender Status
+- **Installierte Antivirenlösung** – SecurityCenter WMI, Registry, Microsoft Defender Status
+- **NIC Receive Buffer Analyse** – 10/25/40 Gbit/s Check, Intel/Microsoft-Empfehlung
 
 ### 📚 Technisch
 - Version auf 1.7 aktualisiert (Synopsis, GUI, Konsole)
-- 14 neue Funktionen implementiert (Nr. 43–56)
+- 15 neue Funktionen implementiert (Nr. 43–57)
 - CHANGELOG.md, Readme.md und Wiki aktualisiert
 
 ---
