@@ -132,8 +132,7 @@ $availableSections = @(
     'ServerComponent',             # Server Component State
     'SecurityCVE',                 # Security CVE Prüfung
     'HttpProxy',                   # HTTP Proxy Konfiguration
-    'AntivirusProduct',            # Installierte Antivirenlösung
-    'NICReceiveBuffer'             # NIC Receive Buffer Analyse
+    'AntivirusProduct'             # Installierte Antivirenlösung
 )
 ```
 
