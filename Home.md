@@ -66,6 +66,7 @@ Das **Exchange Dokumentations-Tool** erstellt automatisch eine umfassende **HTML
 ✅ **Security CVE Prüfung** (v1.7)  
 ✅ **HTTP Proxy Konfiguration** (v1.7)  
 ✅ **Installierte Antivirenlösung** (v1.7)  
+✅ **NIC Receive Buffer Analyse** (v1.7)  
 
 ---
 
