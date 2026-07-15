@@ -1,14 +1,72 @@
-# 📋 Changelog
+# 📋 Changelog / Versionshistorie
 
-Versionshistorie und Update-Informationen.
+**DE:** Versionshistorie und Update-Informationen.
+**EN:** Version history and update information.
 
 ---
 
+## 📌 Version 1.9 (Release) – 2026-07-15
+
+**DE:** ✨ Exchange Build-Versionskatalog & Online-Abgleich
+**EN:** ✨ Exchange Build Version Catalog & Online Sync
+
+### ✨ Änderungen / Changes
+**DE**
+- **Exchange Build-Versionskatalog** – Umfassende Lookup-Tabelle mit allen Builds
+- **Online-Versionsprüfung** – Automatischer Abgleich mit Microsoft Learn
+- **Produktname-Anzeige** – Freundlicher Name (z.B. "Exchange Server SE RTM Jul26SU")
+- **Update-Warnung** – ⚠️ bei veralteter Version + Link zum aktuellsten Build
+- **Support-End-Erkennung** – 🔴 Kritisch bei beendetem Support (2013/2016/2019)
+- **Neue Spalten** in Server-Übersicht und Build-Informationen
+
+**EN**
+- **Exchange Build Version Catalog** – Comprehensive lookup table with all builds
+- **Online Version Check** – Automatic sync with Microsoft Learn build table
+- **Product Name Display** – Friendly name (e.g. "Exchange Server SE RTM Jul26SU")
+- **Update Warning** – ⚠️ for outdated versions + link to latest build
+- **Support End Detection** – 🔴 Critical marking for ended support (2013/2016/2019)
+- **New columns** in server overview and build information
+
+### 📚 Technisch / Technical
+- Version updated to 1.9 (Synopsis, GUI, Console)
+- CHANGELOG.md, Readme.md and Wiki updated
+
+## 📌 Version 1.8 (Release) – 2026-07-10
+
+**DE:** ✨ AutoReseed, BSI CVE-Bugfixes, FIP-FS Fallback, HTML-Links
+**EN:** ✨ AutoReseed, BSI CVE fixes, FIP-FS fallback, HTML links
+
+### ✨ Änderungen / Changes
+**DE**
+- **AutoReseed-Konfiguration** – AutoDagVolumesRootFolderPath, AutoDagDatabasesRootFolderPath, Spare Volumes
+- **Security CVE Prüfung** – Live-BSI RSS-Feed für Exchange & Windows
+- **FIP-FS Scan Engine** – 4-stufige Fallback-Suche (rekursiv, .ini-Scan, Breitsuche, Registry)
+- **ConvertTo-HTMLTable** – Link-Spalte wird korrekt als HTML gerendert
+- **Anti-Malware Status** – Nur noch bei vorhandener FIP-FS Engine als aktiv markiert
+- **CVE-Filter erweitert** – Jetzt Microsoft-Produkte (Exchange + Windows Server)
+- **BSI RSS-Feed** – Korrektes XML-Parsing via Invoke-WebRequest + [xml]
+
+**EN**
+- **AutoReseed Configuration** – AutoDagVolumesRootFolderPath, AutoDagDatabasesRootFolderPath, Spare Volumes
+- **Security CVE Check** – Live BSI RSS feed for Exchange & Windows
+- **FIP-FS Scan Engine** – 4-stage fallback search (recursive, .ini scan, broad search, registry)
+- **ConvertTo-HTMLTable** – Link column now correctly rendered as HTML
+- **Anti-Malware Status** – Only marked active when FIP-FS engine is present
+- **CVE filter expanded** – Now covers Microsoft products (Exchange + Windows Server)
+- **BSI RSS Feed** – Correct XML parsing via Invoke-WebRequest + [xml]
+
+### 📚 Technisch / Technical
+- Version updated to 1.8 (Synopsis, GUI, Console)
+- CHANGELOG.md, Readme.md and Wiki updated
+- GitHub Release v1.8 created
+
 ## 📌 Version 1.7 (Release) – 2026-07-10
 
-**✨ 15 neue System- & Sicherheitschecks**
+**DE:** ✨ 15 neue System- & Sicherheitschecks
+**EN:** ✨ 15 new system & security checks
 
-### ✨ Änderungen
+### ✨ Änderungen / Changes
+**DE**
 - **Windows Features & Rollen** – Installierte Server Rollen per CIM/DISM
 - **.NET Framework Version & DLLs** – Release-Key, Assembly-Versionen
 - **Ausstehende Neustarts** – 6 Prüfmethoden (PendingFileRename, WU, CBS, ServerMgr, CIM, SCCM)
@@ -25,18 +83,37 @@ Versionshistorie und Update-Informationen.
 - **Installierte Antivirenlösung** – SecurityCenter WMI, Registry, Microsoft Defender Status
 - **NIC Receive Buffer Analyse** – 10/25/40 Gbit/s Check, Intel/Microsoft-Empfehlung
 
-### 📚 Technisch
-- Version auf 1.7 aktualisiert (Synopsis, GUI, Konsole)
-- 15 neue Funktionen implementiert (Nr. 43–57)
-- CHANGELOG.md, Readme.md und Wiki aktualisiert
+**EN**
+- **Windows Features & Roles** – Installed server roles via CIM/DISM
+- **.NET Framework Version & DLLs** – Release key, assembly versions
+- **Pending Reboots** – 6 check methods (PendingFileRename, WU, CBS, ServerMgr, CIM, SCCM)
+- **CPU Throttling Analysis** – CurrentClockSpeed vs MaxClockSpeed
+- **Visual C++ Redistributable** – 32/64-bit versions via Registry
+- **Credential Guard Status** – LsaCfgFlags, Virtualization Based Security
+- **Local Administrators** – Members via CIM/ADSI
+- **Domain Trusts & Encryption** – Trust types, SupportedEncryptionTypes
+- **FIP-FS Scan Engine Version** – Anti-Malware Engine, Pattern-Update
+- **Exchange Setting Overrides** – Document all active overrides
+- **Exchange Server Component State** – Maintenance Mode detection
+- **Security CVE Check** – CVE-2021-34470, CVE-2022-21978
+- **HTTP Proxy Configuration** – WinHTTP, Registry, netsh
+- **Installed Antivirus** – SecurityCenter WMI, Registry, Microsoft Defender status
+- **NIC Receive Buffer Analysis** – 10/25/40 Gbit/s check, Intel/Microsoft recommendation
+
+### 📚 Technisch / Technical
+- Version updated to 1.7 (Synopsis, GUI, Console)
+- 15 new functions implemented (No. 43–57)
+- CHANGELOG.md, Readme.md and Wiki updated
 
 ---
 
 ## 📌 Version 1.6 (Release) – 2026-07-10
 
-**✨ 7 neue Dokumentationsbereiche**
+**DE:** ✨ 7 neue Dokumentationsbereiche
+**EN:** ✨ 7 new documentation areas
 
-### ✨ Änderungen
+### ✨ Änderungen / Changes
+**DE**
 - **Message Queue Analyse** – Warteschlangen, Status, Nachrichtenanzahl pro Server
 - **Calendar & Resource Mailbox** – Raum-/Ressourcenpostfächer, AutomateProcessing, BookingWindow, AllowConflicts
 - **Exchange Archive** – Archivpostfächer, ArchiveQuota, ArchiveWarningQuota, Auto-Expanding Archive
@@ -45,10 +122,19 @@ Versionshistorie und Update-Informationen.
 - **Federated Sharing** – Federation Trust, Organization Relationships, Federated Domains
 - **OAuth / Certificate Based Auth** – Auth Server, Auth Config, OAuth-Zertifikate, CBA
 
-### 📚 Technisch
-- Version auf 1.6 aktualisiert (Synopsis, GUI, Konsole)
-- CHANGELOG.md und Readme.md aktualisiert
-- GUI Version-Badge auf schwarze Schrift umgestellt
+**EN**
+- **Message Queue Analysis** – Queues, status, message count per server
+- **Calendar & Resource Mailbox** – Room/resource mailboxes, AutomateProcessing, BookingWindow, AllowConflicts
+- **Exchange Archive** – Archive mailboxes, ArchiveQuota, ArchiveWarningQuota, Auto-Expanding Archive
+- **Exchange Message Size Limits** – Limits at Org, Connector, Remote Domain, and user level
+- **Partner Applications** – OAuth app registrations (SharePoint, Skype, CRM)
+- **Federated Sharing** – Federation Trust, Organization Relationships, Federated Domains
+- **OAuth / Certificate Based Auth** – Auth Server, Auth Config, OAuth certificates, CBA
+
+### 📚 Technisch / Technical
+- Version updated to 1.6 (Synopsis, GUI, Console)
+- CHANGELOG.md and Readme.md updated
+- GUI Version-Badge changed to black font
 
 ---
 
