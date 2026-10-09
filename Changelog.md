@@ -58,7 +58,7 @@
 ### 📚 Technisch / Technical
 - Version updated to 1.8 (Synopsis, GUI, Console)
 - CHANGELOG.md, Readme.md and Wiki updated
-- GitHub Release v1.8 created
+- GitLab Release v1.8 created
 
 ## 📌 Version 1.7 (Release) – 2026-07-10
 

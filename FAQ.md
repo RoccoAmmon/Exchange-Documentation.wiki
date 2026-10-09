@@ -118,7 +118,7 @@ Exchange_Dokumentation_20260604_120000.log
 |---|---|---|
 | **HTML** | Anzeigen, Word-Import, Web | ~5-10 MB |
 | **PDF** | Druck, Versand, Archiv | ~10-20 MB |
-| **Markdown** | Wiki, GitHub, Dokumentation | ~1-2 MB |
+| **Markdown** | Wiki, GitLab, Dokumentation | ~1-2 MB |
 
 ---
 
@@ -216,7 +216,7 @@ Start-Process "D:\Reports\Exchange_Dokumentation.html"
 
 ✅ **Read-Only** – Ändert nichts  
 ✅ **Open Source** – Code einsehbar  
-✅ **Signiert?** – Nein, aus GitHub  
+✅ **Signiert?** – Nein, aus GitLab  
 ✅ **Zertifikat?** – Nein  
 
 **Empfehlung:** 
@@ -314,7 +314,7 @@ Select-String -Path '.\Exchange_Dokumentation.ps1' -Pattern 'Version:'
 
 ### Gibt es neue Versionen?
 
-**Ja!** Prüfen auf GitHub:
+**Ja!** Prüfen auf GitLab:
 
 ```powershell
 cd Exchange-Documentation
@@ -329,9 +329,9 @@ git pull origin main
 
 ### Kann ich ein Feature-Request einreichen?
 
-**Ja!** Bitte auf GitHub:
+**Ja!** Bitte auf GitLab:
 
-🔗 https://github.com/RoccoAmmon/Exchange-Documentation/issues
+🔗 https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/issues
 
 - Bug-Reports
 - Feature-Anfragen
@@ -345,7 +345,7 @@ git pull origin main
 
 1. **Dieses Wiki** – Umfassende Dokumentation
 2. **Troubleshooting** – [Siehe hier](Troubleshooting)
-3. **GitHub Issues** – Probleme melden
+3. **GitLab Issues** – Probleme melden
 4. **Best Practices** – [Siehe hier](Best-Practices)
 
 ---

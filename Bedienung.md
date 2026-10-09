@@ -234,7 +234,7 @@ $script:DNSServer = ""
 ```
 
 ### Markdown
-- ✅ GitHub-kompatibel
+- ✅ GitLab-kompatibel
 - ✅ Wiki-freundlich
 - ✅ Versionskontrolle-freundlich
 

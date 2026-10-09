@@ -335,7 +335,7 @@ New-PSSession -ComputerName 'EX01' -Credential $cred
 
 1. **Dieses Wiki** – Volle Dokumentation durchsuchen
 2. **Logs prüfen** – `C:\ExchangeDoku\*.log`
-3. **GitHub Issues** – Fehler melden
+3. **GitLab Issues** – Fehler melden
 4. **Troubleshooting Chat** – Communities
 
 ### Fehler melden
@@ -344,7 +344,7 @@ Wenn Sie einen Fehler finden:
 
 1. **Log-Datei** exportieren
 2. **Schritte** reproduzieren
-3. **GitHub Issue** öffnen: https://github.com/RoccoAmmon/Exchange-Documentation/issues
+3. **GitLab Issue** öffnen: https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/issues
 
 **Angaben für Issue:**
 
@@ -389,8 +389,8 @@ Falls das Skript langsam ist:
 # 1. Sofort stoppen: Ctrl+C
 # 2. Log-Datei speichern
 # 3. Fehler reproduzieren
-# 4. Issue auf GitHub öffnen
-# 5. Kontakt: GitHub Issues
+# 4. Issue auf GitLab öffnen
+# 5. Kontakt: GitLab Issues
 ```
 
 ---

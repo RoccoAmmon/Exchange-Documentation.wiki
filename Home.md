@@ -10,9 +10,9 @@
 **DE:** Neu hier? Beginnen Sie hier:
 **EN:** New here? Start here:
 
-1. **[Installation Guide](https://github.com/RoccoAmmon/Exchange-Documentation/wiki/Installation)** – Schritt-für-Schritt Setup / Step-by-step setup
-2. **[Erste Schritte / Getting Started](https://github.com/RoccoAmmon/Exchange-Documentation/wiki/Bedienung)** – Grundlegende Verwendung / Basic usage
-3. **[Beispiele / Examples](https://github.com/RoccoAmmon/Exchange-Documentation/wiki/Beispiele)** – Praktische Use Cases / Practical use cases
+1. **[Installation Guide](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/wikis/Installation)** – Schritt-für-Schritt Setup / Step-by-step setup
+2. **[Erste Schritte / Getting Started](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/wikis/Bedienung)** – Grundlegende Verwendung / Basic usage
+3. **[Beispiele / Examples](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/wikis/Beispiele)** – Praktische Use Cases / Practical use cases
 
 ---
 
@@ -105,17 +105,17 @@
 ## 🐛 Problem?
 
 - 📖 Schaue in [Troubleshooting](Troubleshooting)
-- 💬 Öffne ein [GitHub Issue](https://github.com/RoccoAmmon/Exchange-Documentation/issues)
+- 💬 Öffne ein [GitLab Issue](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/issues)
 - 📞 Siehe [Support-Seite](Troubleshooting#support)
 
 ---
 
 ## 📖 Weitere Ressourcen
 
-- 🔗 [GitHub Repository](https://github.com/RoccoAmmon/Exchange-Documentation)
-- 📝 [README](https://github.com/RoccoAmmon/Exchange-Documentation/blob/main/README.md)
+- 🔗 [GitLab Repository](https://gitlab.com/RoccoAmmon/Exchange-Documentation)
+- 📝 [README](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/blob/main/README.md)
 - 📋 [Changelog](Changelog)
-- 🐛 [Issues & Bugs](https://github.com/RoccoAmmon/Exchange-Documentation/issues)
+- 🐛 [Issues & Bugs](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/issues)
 
 ---
 

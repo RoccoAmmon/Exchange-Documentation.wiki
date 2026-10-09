@@ -44,7 +44,7 @@ Ausführliche Anleitung zur Installation und Einrichtung des Exchange Dokumentat
 cd C:\Scripts
 
 # Klone das Repository
-git clone https://github.com/RoccoAmmon/Exchange-Documentation.git
+git clone https://gitlab.com/RoccoAmmon/Exchange-Documentation.git
 cd Exchange-Documentation
 
 # Optional: Zum neuesten Release wechseln
@@ -224,4 +224,4 @@ Nach erfolgreicher Installation:
 
 - 🔍 [Troubleshooting Guide](Troubleshooting)
 - ❓ [FAQ](FAQ)
-- 🐛 [GitHub Issues](https://github.com/RoccoAmmon/Exchange-Documentation/issues)
+- 🐛 [GitLab Issues](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/issues)

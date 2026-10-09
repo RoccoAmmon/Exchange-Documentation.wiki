@@ -433,7 +433,7 @@ Markdown hat **vereinfachte Struktur**:
 ...
 ```
 
-**Vorteil:** GitHub-kompatibel, Wiki-freundlich
+**Vorteil:** GitLab-kompatibel, Wiki-freundlich
 
 ---
 
