@@ -17,6 +17,21 @@ Umfassende Anleitung zur Verwendung des Exchange Dokumentations-Tools.
 | `-Sections` | string[] | (alle) | Dokumentationsbereiche | Siehe unten |
 | `-ShowGui` | switch | - | GUI erzwingen | `-ShowGui` |
 | `-NoGui` | switch | - | GUI unterdrücken | `-NoGui` |
+| `-Language` | DE/EN | DE | Sprache für Skript & Reports | `-Language EN` |
+| `-NoUpdateCheck` | switch | - | Update-Prüfung beim Start deaktivieren | `-NoUpdateCheck` |
+| `-NoSelfUpdate` | switch | - | Selbst-Update komplett deaktivieren | `-NoSelfUpdate` |
+
+### Automatisches Update / Automatic Update
+
+**DE:** Ab v2.1 prüft das Skript beim Start asynchron gegen die [GitLab-Releases-API](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/releases). Ist eine neuere Version vorhanden, erscheint ein **Update-Badge in der GUI**:
+- **Klick** auf das Badge = Update herunterladen, verifizieren (SHA256/Größe/Syntax/Version), installieren (mit Backup) und Skript neu starten
+- **Rechtsklick** auf das Badge = Release-Seite im Browser öffnen
+- In der Konsole fragt das Skript mit `j`/`n` nach der Aktualisierung
+
+**EN:** From v2.1 the script asynchronously checks the [GitLab Releases API](https://gitlab.com/RoccoAmmon/Exchange-Documentation/-/releases) at startup. If a newer version exists, an **update badge appears in the GUI**:
+- **Click** the badge = download, verify (SHA256/size/syntax/version), install (with backup) and restart the script
+- **Right-click** the badge = open the release page in your browser
+- In the console the script asks for update confirmation with `j`/`n`
 
 ---
 

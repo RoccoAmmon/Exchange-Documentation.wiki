@@ -76,6 +76,10 @@
 ✅ Exchange Build catalog & online sync (v1.9)  
 ✅ Product name display & update warning (v1.9)  
 ✅ Support end detection & critical marking (v1.9)  
+✅ DE/EN language switch & localized reports (v2.0)  
+✅ Automatic self-update via GitLab Releases (v2.1)  
+✅ GUI update badge & `-NoUpdateCheck`/`-NoSelfUpdate` (v2.1)  
+✅ Parallel reachability check with TCP fallback (v2.1)  
 
 ---
 
@@ -119,4 +123,4 @@
 
 ---
 
-**Version:** 1.8 | **Letztes Update:** 2026-07-10 | **Autor:** Rocco Ammon
+**Version:** 2.1 | **Letztes Update:** 2026-11-01 | **Autor:** Rocco Ammon

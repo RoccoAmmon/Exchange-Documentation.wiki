@@ -5,6 +5,74 @@
 
 ---
 
+## 📌 Version 2.1 (Release) – 2026-11-01
+
+**DE:** 🔄 Self-Update, paralleler Erreichbarkeits-Check & Vollständige DE/EN-Lokalisierung
+**EN:** 🔄 Self-Update, parallel reachability check & complete DE/EN localization
+
+### ✨ Änderungen / Changes
+**DE**
+- **Automatisches Self-Update** – Versionsprüfung gegen GitLab Releases (asynchron, blockiert den Start nicht)
+- **Update-Badge in der GUI** – Klick = Update installieren, Rechtsklick = Release-Seite
+- **Konsolen-Update** – `j`-Bestätigung vor dem Datenabgleich
+- **Sicherheitsverifikation** – SHA256, Dateigröße, PowerShell-Syntax, Versionsnummer
+- **Backup & Rollback** – Automatische Sicherung + Rollback-Hilfsprozess bei Fehlern
+- **Neue Parameter** – `-NoUpdateCheck` und `-NoSelfUpdate`
+- **Erreichbarkeits-Check** – Parallel (Jobs) mit TCP-Fallback (135/443) und 15s-Timeout
+- **DE/EN vollständig** – 957 Übersetzungspaare, 0 Rest-Lücken (356 Log + 314 DOC)
+- **Build-Katalog** – SE/2019/2016 bis Oct26SU, korrekte KB-Download-Links (114 Einträge)
+- **MS-Learn-Parser** – Neu: abschnittsweise über h2-IDs, sprachunabhängig, mit Regressionsschutz
+
+**EN**
+- **Automatic Self-Update** – Version check against GitLab Releases (async, non-blocking)
+- **GUI Update Badge** – Click = install update, right-click = release page
+- **Console Update** – `j` confirmation before data collection
+- **Package Verification** – SHA256, file size, PowerShell syntax, version number
+- **Backup & Rollback** – Automatic backup + rollback helper process on failure
+- **New Parameters** – `-NoUpdateCheck` and `-NoSelfUpdate`
+- **Reachability Check** – Parallel (jobs) with TCP fallback (135/443) and 15s timeout
+- **DE/EN complete** – 957 translation pairs, zero gaps (356 log + 314 doc)
+- **Build Catalog** – SE/2019/2016 up to Oct26SU, correct KB download links (114 entries)
+- **MS Learn Parser** – New: section-based via h2 IDs, language independent, regression guard
+
+### 🐛 Fixes
+- `PSRemotingJob.Remove()`-Fehler beim Erreichbarkeits-Check / during reachability check
+- ADSI-Admin-Gruppen-Lookup über SID mit Fallbacks / admin group lookup via SID with fallbacks
+- PDF-Export mit Edge/Chrome-Headless-Fallback / PDF export with Edge/Chrome headless fallback
+
+### 📚 Technisch / Technical
+- Version updated to 2.1 (Synopsis, GUI, Console, Report-Meta)
+- CHANGELOG.md, Readme.md and Wiki updated
+- GitLab Release v2.1 created
+
+---
+
+## 📌 Version 2.0 (Release) – 2026-07-16
+
+**DE:** 🌐 Sprachumschaltung Deutsch/Englisch (DE/EN)
+**EN:** 🌐 German/English language switch (DE/EN)
+
+### ✨ Änderungen / Changes
+**DE**
+- **`-Language` Parameter** – `[ValidateSet("DE","EN")]`, Standard DE
+- **Lokalisierungs-Engine** – `$script:LocUI`, `$script:LocContentPairs` (685 Paare), `Get-LocText`, `ConvertTo-LocalizedText`, `ConvertTo-LocalizedHtml`
+- **GUI-Sprachumschalter** – Deutsch/Englisch-Toggle im Startdialog
+- **Lokalisierte Reports** – HTML, PDF und Markdown in Deutsch oder Englisch
+- **Lokalisierte Dateinamen** – `Exchange_Dokumentation`/`Exchange_Documentation` je nach Sprache
+
+**EN**
+- **`-Language` parameter** – `[ValidateSet("DE","EN")]`, default DE
+- **Localization engine** – `$script:LocUI`, `$script:LocContentPairs` (685 pairs), `Get-LocText`, `ConvertTo-LocalizedText`, `ConvertTo-LocalizedHtml`
+- **GUI language toggle** – German/English toggle in the start dialog
+- **Localized reports** – HTML, PDF and Markdown in German or English
+- **Localized filenames** – `Exchange_Dokumentation`/`Exchange_Documentation` depending on language
+
+### 📚 Technisch / Technical
+- Version updated to 2.0 (Synopsis, GUI, Console)
+- CHANGELOG.md, Readme.md and Wiki updated
+
+---
+
 ## 📌 Version 1.9 (Release) – 2026-07-15
 
 **DE:** ✨ Exchange Build-Versionskatalog & Online-Abgleich
@@ -256,7 +324,7 @@
 ### 🔜 Geplante Features (Roadmap)
 - **v1.1 (Q3 2026):** Verbessertes GUI-Design, Excel-Export (.xlsx), Comparative Reports, automatische Fehlererkennung.
 - **v1.2 (Q4 2026):** Multilingual Support, Cloud-Backup Integration, Compliance-Reports, API, Docker-Container.
-- **v2.0 (2027):** Exchange Online Support, Hybrid-Mode, Web-Dashboard, Trend-Analyse, Predictive Maintenance Alerts.
+- **v2.2:** Exchange Online Support, Hybrid-Mode, Web-Dashboard, Trend-Analyse, Predictive Maintenance Alerts.
 
 ---
 
@@ -273,8 +341,10 @@ Das Projekt folgt **Semantic Versioning** (`v[MAJOR].[MINOR].[PATCH]`).
 
 | Version | Release | Support bis | Status |
 | :--- | :--- | :--- | :--- |
-| v1.4 | 2026-06-29 | 2027-06-29 | 🟢 Active |
+| v2.1 | 2026-11-01 | 2027-11-01 | 🟢 Active |
+| v2.0 | 2026-07-16 | 2027-07-16 | 🟢 Active |
+| v1.9 | 2026-07-15 | 2027-07-15 | 🟡 Legacy |
+| v1.4 | 2026-06-29 | 2027-06-29 | 🟡 Legacy |
 | v1.3 | 2026-06-10 | 2027-06-10 | 🟡 Legacy |
 | v1.1 | 2026-06-04 | 2027-06-04 | 🟡 Legacy |
-| v1.0 | 2026-06-03 | 2027-06-03 | 🟡 Legacy |
-| v2.0 | 2027 | TBD | 🔵 Future |
+| v1.0 | 2026-06-03 | 2027-06-03 | 🔴 EOL |
