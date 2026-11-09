@@ -48,7 +48,7 @@ git clone https://gitlab.com/RoccoAmmon/Exchange-Documentation.git
 cd Exchange-Documentation
 
 # Optional: Zum neuesten Release wechseln
-git checkout v2.1
+git checkout v2.2
 ```
 
 > **Tipp / Tip:** Ab v2.1 kann das Skript sich auch **selbst aktualisieren** (Update-Badge in der GUI bzw. `j`-Bestätigung in der Konsole). Siehe [Bedienung](Bedienung#automatisches-update--automatic-update).

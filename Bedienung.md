@@ -14,6 +14,7 @@ Umfassende Anleitung zur Verwendung des Exchange Dokumentations-Tools.
 | `-CompanyName` | string | Meine Organisation | Firmenname im Bericht | `'Contoso GmbH'` |
 | `-OutputPath` | string | C:\ExchangeDoku | Ausgabeverzeichnis | `'D:\Reports'` |
 | `-OutputFormats` | string[] | @('HTML') | Ausgabeformate | `@('HTML','PDF')` |
+| `-PdfOrientation` | Landscape/Portrait | Landscape | PDF-Seitenausrichtung (A4) | `-PdfOrientation Portrait` |
 | `-Sections` | string[] | (alle) | Dokumentationsbereiche | Siehe unten |
 | `-ShowGui` | switch | - | GUI erzwingen | `-ShowGui` |
 | `-NoGui` | switch | - | GUI unterdrücken | `-NoGui` |

@@ -5,6 +5,31 @@
 
 ---
 
+## 📌 Version 2.2 (Release) – 2026-11-09
+
+**DE:** 📄 PDF-Export im A4-Querformat & saubere Tabellenumbrüche
+**EN:** 📄 A4 landscape PDF export & clean table page breaks
+
+### ✨ Änderungen / Changes
+**DE**
+- **A4-Querformat als Standard** – `-PdfOrientation Landscape|Portrait` und GUI-Umschalter
+- **Lange Tabellen** – brechen sauber über Seiten um, der Tabellenkopf wird wiederholt
+- **Breite Spalten/URLs** – werden umbrochen statt abgeschnitten
+- **Word-COM-Export** – Papierformat, Ausrichtung und Ränder explizit; Tabellen werden auf Seitenbreite eingepasst
+
+**EN**
+- **A4 landscape by default** – `-PdfOrientation Landscape|Portrait` and GUI toggle
+- **Long tables** – break across pages cleanly, the header row repeats
+- **Wide columns/URLs** – wrap instead of being cut off
+- **Word COM export** – explicit paper size, orientation and margins; tables fitted to page width
+
+### 📚 Technisch / Technical
+- Version updated to 2.2 (Synopsis, GUI, Console, Report-Meta)
+- CHANGELOG.md, Readme.md and Wiki updated
+- GitLab and GitHub Release v2.2 created
+
+---
+
 ## 📌 Version 2.1 (Release) – 2026-11-01
 
 **DE:** 🔄 Self-Update, paralleler Erreichbarkeits-Check & Vollständige DE/EN-Lokalisierung
